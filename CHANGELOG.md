@@ -2,6 +2,14 @@
 
 All notable changes to this project. Versions follow [docs/versioning.md](docs/versioning.md).
 
+## [0.2.1] - 2026-12-08
+
+### Added
+- Demo video (56 seconds): a tour of the workflow, then the saved results page.
+- Screenshot of the n8n workflow.
+
+Workflow, data and results are unchanged.
+
 ## [0.2.0] - 2026-11-23
 
 ### Changed

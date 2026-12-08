@@ -2,9 +2,15 @@
 
 **Can AI fill the shop filters a catalogue is missing? An n8n workflow asks Claude to read product text and fill style, color, shape and material, with a quote as evidence. Scored against a keyword matcher on 259 real products whose values were hidden.**
 
-**Current version:** 0.2.0
+**Current version:** 0.2.1
 
 Live results: https://kostasxeras.com/catalog-attribute-extractor/
+
+Demo video (56 seconds, workflow tour and saved results): [kostasxeras.com/projects/catalog-attribute-extractor.html#demo](https://kostasxeras.com/projects/catalog-attribute-extractor.html#demo)
+
+![The extract workflow in n8n](docs/screenshots/workflows/01-extract.png)
+
+[About this screenshot](docs/screenshots/workflows/README.md)
 
 ![Catalog Attribute Extractor results page](docs/screenshots/desktop.webp)
 
